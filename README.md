@@ -71,7 +71,6 @@ app/
 
 - O diário do exame de consciência **não** entra no backup automático em nuvem nem na transferência entre aparelhos. Ele só sai do celular pelo exportar/importar manual do app.
 - Os demais dados (preferências, posições de leitura e marcações) seguem as regras normais de backup do Android.
-- Não suba para este repositório: `local.properties`, arquivos `.jks`/`.keystore`, `keystore.properties`, senhas ou `google-services.json`.
 
 ## Equipe
 
